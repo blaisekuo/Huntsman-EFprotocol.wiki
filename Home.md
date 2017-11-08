@@ -1,0 +1,1 @@
+aperture-test.ino - use this code to test a lens with an aperture diaphragm full open and step close test.
