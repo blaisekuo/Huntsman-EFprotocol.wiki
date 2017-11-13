@@ -13,3 +13,17 @@ GND
 When running the sketch, open a terminal in 19200 bps
 
 send either a 0 or 1 to send commands to the lens for either of the test code.
+
+Uses SPI.h
+
+Talking to lenses requires downclocking the arduino, with the following lines:
+
+  CLKPR = B10000000;
+  CLKPR = B00000001;
+
+Also settingthe SPI mode here:
+
+SPI.beginTransaction(SPISettings(SPI_CLOCK_DIV128,MSBFIRST,SPI_MODE3));
+
+
+
