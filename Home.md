@@ -25,5 +25,7 @@ Also settingthe SPI mode here:
 
 SPI.beginTransaction(SPISettings(SPI_CLOCK_DIV128,MSBFIRST,SPI_MODE3));
 
+spi tutorial:
 
+http://tronixstuff.com/2011/05/13/tutorial-arduino-and-the-spi-bus/
 
