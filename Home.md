@@ -1,5 +1,6 @@
-aperture-test.ino - use this code to test a lens with an aperture diaphragm full open and step close test.
-focus-test.ino - tests focus slewq to infinitiy and zero.
+aperture-test.ino - use this code to test a lens with an aperture diaphragm full open and step close test. Send 0 or 1 on serial monitor.
+focus-test.ino - tests focus slew to infinity and zero. send 0 to 0 and 1 to infiniti
+focus-smallstep,ino - send 1 to move focus to infinity, then 0 a few times to step back to 0.
 
 Using an Arduino Uno
 
@@ -11,8 +12,6 @@ GND
 10 - VDD
 
 When running the sketch, open a terminal in 19200 bps
-
-send either a 0 or 1 to send commands to the lens for either of the test code.
 
 Uses SPI.h
 
